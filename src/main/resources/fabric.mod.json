@@ -1,0 +1,18 @@
+{
+	"schemaVersion": 1,
+	"id": "tallhoppercart",
+	"version": "${version}",
+	"name": "Tall Hopper Cart",
+	"description": "Adjusts hitbox of hopper minecarts so that the Minecart Improvements datapack is compatable with traditional cartloader designs.",
+	"license": "MIT",
+	"icon": "assets/tallhoppercart/icon.png",
+	"environment": "*",
+	"mixins": [
+		"tallhoppercart.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25"
+	}
+}

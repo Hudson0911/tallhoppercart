@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "dev.hod.tallcart.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"MinecartHopperMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
